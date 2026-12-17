@@ -1,40 +1,40 @@
 {
-  "version": "0.1.12",
+  "version": "0.1.13",
   "state": "published",
-  "generatedAt": "2026-10-21T02:10:59.898Z",
+  "generatedAt": "2026-12-17T02:05:48.712Z",
   "sources": [
     {
       "id": "huggingface",
       "status": "success",
-      "snapshotId": "huggingface:2026-10-21T02:11:01.746Z",
-      "checksum": "e9aa3f90389ba3865e5fe6c598e12b7639bd14bad3385583d3856b9d1d16bbff",
+      "snapshotId": "huggingface:2026-12-17T02:05:49.928Z",
+      "checksum": "76402444dcee10c3509627a4c3713a8ce90934052b26eb8832b040f9e4982d6d",
       "recordCount": 25,
-      "fetchedAt": "2026-10-21T02:11:01.746Z"
+      "fetchedAt": "2026-12-17T02:05:49.928Z"
     },
     {
       "id": "openrouter",
       "status": "success",
-      "snapshotId": "openrouter:2026-10-21T02:10:59.898Z",
-      "checksum": "031fddd47ef4dd2fe24765039b70078afa1844cb67764b04d49d77da7974c5c2",
-      "recordCount": 468,
-      "fetchedAt": "2026-10-21T02:10:59.898Z"
+      "snapshotId": "openrouter:2026-12-17T02:05:48.712Z",
+      "checksum": "34f5c1d2a4a9387a1008bb4f9cdf733160617693b9a645b3cf99e7eb5321a536",
+      "recordCount": 473,
+      "fetchedAt": "2026-12-17T02:05:48.712Z"
     }
   ],
   "metrics": {
-    "canonicalModels": 381,
-    "routes": 546,
-    "evidence": 781,
-    "conflicts": 22,
-    "unknownCapabilities": 1862,
+    "canonicalModels": 376,
+    "routes": 548,
+    "evidence": 755,
+    "conflicts": 17,
+    "unknownCapabilities": 1755,
     "contextCompleteness": 100,
-    "pricingCompleteness": 98.16272965879264,
+    "pricingCompleteness": 97.6063829787234,
     "supportedCapabilities": {
-      "vision": 232,
-      "tools": 313,
-      "reasoning": 264,
-      "structuredOutput": 339,
-      "audioInput": 34,
-      "audioOutput": 4
+      "vision": 259,
+      "tools": 321,
+      "reasoning": 283,
+      "structuredOutput": 341,
+      "audioInput": 44,
+      "audioOutput": 5
     }
   },
   "versions": {
@@ -45,9 +45,9 @@
     "qualityPolicy": "1.0"
   },
   "checksums": {
-    "sources": "031fddd47ef4dd2fe24765039b70078afa1844cb67764b04d49d77da7974c5c2",
-    "canonical": "9827ad8e0c409dd14f0908bedac8fc3b49bd202a528195b30179517ab2f07ec6",
-    "evidence": "b268fa8a37b30323d1b3b0a70cb419cd396b1fff1d5748b03c4a0e55673cac7d",
-    "registry": "dad8f8363215e9af1b21c60a411af87505387ee658321700e806f008da4c25bc"
+    "sources": "34f5c1d2a4a9387a1008bb4f9cdf733160617693b9a645b3cf99e7eb5321a536",
+    "canonical": "40c35e0b8fd75f94a04f1709b331be3703796899c0a19e20d73f000e3ad035b2",
+    "evidence": "fb61b924938d8d68e68a523db0a30a6c25353abd5e9dc6b979e401e2a9dfaafe",
+    "registry": "40a1f2109c1fcde08adc27fc379b48796fe01647701ac542e42159f341ee4e53"
   }
 }
