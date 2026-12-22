@@ -4,23 +4,6 @@
   "warnings": [],
   "metrics": {
     "previous": {
-      "canonicalModels": 377,
-      "routes": 542,
-      "evidence": 781,
-      "conflicts": 22,
-      "unknownCapabilities": 1848,
-      "contextCompleteness": 100,
-      "pricingCompleteness": 98.14323607427056,
-      "supportedCapabilities": {
-        "vision": 228,
-        "tools": 307,
-        "reasoning": 259,
-        "structuredOutput": 336,
-        "audioInput": 34,
-        "audioOutput": 4
-      }
-    },
-    "candidate": {
       "canonicalModels": 381,
       "routes": 546,
       "evidence": 781,
@@ -35,6 +18,23 @@
         "structuredOutput": 339,
         "audioInput": 34,
         "audioOutput": 4
+      }
+    },
+    "candidate": {
+      "canonicalModels": 388,
+      "routes": 559,
+      "evidence": 752,
+      "conflicts": 16,
+      "unknownCapabilities": 1805,
+      "contextCompleteness": 100,
+      "pricingCompleteness": 97.68041237113401,
+      "supportedCapabilities": {
+        "vision": 269,
+        "tools": 332,
+        "reasoning": 295,
+        "structuredOutput": 353,
+        "audioInput": 45,
+        "audioOutput": 5
       }
     }
   }
