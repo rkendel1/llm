@@ -1,0 +1,53 @@
+{
+  "version": "0.1.13",
+  "state": "published",
+  "generatedAt": "2026-12-30T02:05:55.981Z",
+  "sources": [
+    {
+      "id": "huggingface",
+      "status": "success",
+      "snapshotId": "huggingface:2026-12-30T02:05:58.329Z",
+      "checksum": "036d1fb9b29a783dd7c48c4a7df0914ad55ffafbf393c0a582349b7cc24ed487",
+      "recordCount": 25,
+      "fetchedAt": "2026-12-30T02:05:58.329Z"
+    },
+    {
+      "id": "openrouter",
+      "status": "success",
+      "snapshotId": "openrouter:2026-12-30T02:05:55.981Z",
+      "checksum": "25fdc5f8d6820e987025a5e7697d113c8159fa6b24a861ded30da58ea1cfe7c1",
+      "recordCount": 491,
+      "fetchedAt": "2026-12-30T02:05:55.981Z"
+    }
+  ],
+  "metrics": {
+    "canonicalModels": 389,
+    "routes": 564,
+    "evidence": 768,
+    "conflicts": 19,
+    "unknownCapabilities": 1811,
+    "contextCompleteness": 100,
+    "pricingCompleteness": 97.68637532133675,
+    "supportedCapabilities": {
+      "vision": 268,
+      "tools": 336,
+      "reasoning": 292,
+      "structuredOutput": 357,
+      "audioInput": 43,
+      "audioOutput": 5
+    }
+  },
+  "versions": {
+    "schema": "1",
+    "adapter": "openrouter@1.3.0;huggingface@1",
+    "normalization": "1.1",
+    "reconciliation": "1.0",
+    "qualityPolicy": "1.0"
+  },
+  "checksums": {
+    "sources": "25fdc5f8d6820e987025a5e7697d113c8159fa6b24a861ded30da58ea1cfe7c1",
+    "canonical": "a3bb798f5f30d653d25b1fae2ea286d0d2e218597c6acceeb4e81e4ef8b020d9",
+    "evidence": "3f15193dffa59257d89a5ae573dff73d4789b1a0b3ae3873c3260b094a4fb83a",
+    "registry": "1fa35949618b245acecbecb69672d555759508bd5e533b0c0367149cd49fbe93"
+  }
+}
